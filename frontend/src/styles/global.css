@@ -1,0 +1,40 @@
+
+/* Reset default browser spacing */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Application-wide settings */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7f4;
+    color: #34443b;
+    min-height: 100vh;
+}
+
+/* Remove default button font differences */
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* General typography */
+
+h1,
+h2,
+h3,
+h4,
+p {
+    margin: 0;
+}
+
+/* Remove default button borders */
+
+button {
+    border: none;
+}
